@@ -1,16 +1,126 @@
-# React + Vite
+# 🔐 Pass-OP Vault
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Pass-OP Vault is a modern, responsive password manager web application built from scratch to securely store and manage website credentials. It provides a smooth user experience with a clean UI, real-time feedback, and scalable backend architecture.
 
-Currently, two official plugins are available:
+The project demonstrates full-stack development skills including frontend UI design, backend API development, and database integration.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## React Compiler
+## 🚀 Features
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- Secure credential storage (site + username + password)
+- Edit and update saved credentials
+- Delete stored entries
+- Responsive UI for all screen sizes
+- Instant user feedback with toast notifications
+- Unique ID generation for reliable data handling
+- RESTful backend architecture
 
-## Expanding the ESLint configuration
+---
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+## 🛠 Tech Stack
+
+### Frontend
+- React
+- Tailwind CSS
+- React Toastify
+
+### Backend
+- Node.js
+- Express.js
+
+### Database
+- MongoDB
+
+### Utilities
+- UUID (unique ID generation)
+
+---
+
+## 📂 Project Structure
+
+```
+Pass-OP_Vault
+│
+├── frontend      # React + Tailwind UI
+├── backend       # Express server & API routes
+└── config        # Database configuration
+```
+
+---
+
+## ⚙ Installation & Setup
+
+### 1. Clone the repository
+
+```
+git clone https://github.com/your-username/Pass-OP_Vault.git
+cd Pass-OP_Vault
+```
+
+---
+
+### 2. Backend setup
+
+```
+cd backend
+npm install
+npm start
+```
+
+---
+
+### 3. Frontend setup
+
+```
+cd frontend
+npm install
+npm run dev
+```
+
+Make sure MongoDB is running locally or connected via a cloud database URI.
+
+---
+
+## 🔒 Environment Variables
+
+Create a `.env` file inside the backend folder:
+
+```
+PORT=3000
+MONGO_URI=your_mongodb_connection_string
+```
+
+---
+
+## 🎯 Future Improvements
+
+- User authentication system
+- Credential encryption
+- Search and filtering features
+- Cloud deployment
+- Advanced security enhancements
+
+---
+
+## 🤝 Contribution
+
+Contributions are welcome. Fork the repository and submit a pull request to propose improvements.
+
+---
+
+## 📄 License
+
+This project is licensed under the MIT License.
+
+---
+
+## 👨‍💻 Developer
+
+**Ansh Gupta**
+
+Full-stack project built from scratch to demonstrate practical React development, backend API design, and MongoDB integration.
+
+---
+
+⭐ If you found this project useful, consider giving it a star!
